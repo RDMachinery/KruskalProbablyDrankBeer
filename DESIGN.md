@@ -31,12 +31,3 @@ The program runs from top to bottom:
 
 **The problem is written into the program.** This keeps it to one file with nothing to parse. The two lists are near the top, where they are easy to find and change.
 
-## Requirements met
-
-| Requirement | Where |
-|---|---|
-| R1 | `PUBS`, `PIPES` |
-| R2, R3, R4 | `kruskal` |
-| R5, R7, R8 | `main` |
-| R6 | `cheapestByTryingEverything`, `main` |
-| R9 | `Groups.indexOf` |
