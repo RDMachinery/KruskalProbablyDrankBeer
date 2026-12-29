@@ -70,8 +70,6 @@ If the pipes can't connect every place, the program says so.
 
 It finds the lowest total cost and nothing more. It doesn't find the shortest route between two particular places, and it doesn't provide a spare route in case a pipe fails.
 
-## Documents
+## Article
 
-- [Requirements](REQUIREMENTS.md): what the program has to do
-- [Design specification](DESIGN.md): how it is arranged, and why
-- [Technical specification](TECHNICAL.md): the details of the code
+[How To Use Kruskal's Algorithm To Join Up Six Pubs Without Going Bankrupt](https://medium.com/@mariogianota/how-to-use-kruskals-algorithm-to-join-up-six-pubs-without-going-bankrupt-f022adaffbb1)
